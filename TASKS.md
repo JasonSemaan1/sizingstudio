@@ -1,17 +1,17 @@
 # Sizing Studio Tasks
 
 ## Phase 1 - Basic working app
-- [ ] Create fake customer data generator
-- [ ] Create simple rules engine
-- [ ] Create Streamlit UI with sidebar requirement inputs
-- [ ] Show eligible and ineligible counts
-- [ ] Show rule waterfall
-- [ ] Generate SQL-like WHERE clause
-- [ ] Add basic tests
+- [x] Create fake customer data generator
+- [x] Create simple rules engine
+- [x] Create Streamlit UI with sidebar requirement inputs
+- [x] Show eligible and ineligible counts
+- [x] Show rule waterfall
+- [x] Generate SQL-like WHERE clause
+- [x] Add basic tests
 
 ## Phase 2 - Demo polish
-- [ ] Add event log
-- [ ] Add scenario comparison
+- [x] Add event log
+- [x] Add scenario comparison
 - [ ] Add downloadable sample CSV
 - [ ] Add better charts
 - [ ] Add QR-code-friendly input screen
